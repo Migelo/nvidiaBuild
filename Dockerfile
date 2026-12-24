@@ -1,7 +1,7 @@
 # Use NVIDIA CUDA container as the base image
 FROM nvcr.io/nvidia/nvhpc:26.11-devel-cuda_multi-ubuntu22.04
 
-ARG HDF5_VERSION=2.3.0
+ARG HDF5_VERSION=2.3.1
 ARG CMAKE_VERSION=4.5.1
 
 ENV HDFPATH=/home/cernetic/sw/hdf5/intallNvidiaopenmpi
